@@ -78,7 +78,7 @@ E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu
 
 <img src="https://img.shields.io/badge/KAWASAKI-VERSYS%201000-66CC33?style=for-the-badge&logo=kawasaki&logoColor=000000&labelColor=000000"/>
 
-*"Código de dia, estrada no fim de semana."*
+*"Suporte de dia, estrada no fim de semana."*
 
 </div>
 
