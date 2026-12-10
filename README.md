@@ -102,12 +102,19 @@ E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu
 
 <div align="center">
 
-<p align="center">
-  <a href="https://github.com/rogeriodoriko">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&hide_border=false&title_color=66CC33&icon_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33&cache_seconds=86400" alt="Estatísticas do GitHub"/>
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&title_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33&cache_seconds=86400" alt="Linguagens mais usadas"/>
-  </a>
-</p>
+<img height="170" src="https://streak-stats.demolab.com/?user=rogeriodoriko&background=000000&ring=66CC33&fire=66CC33&currStreakLabel=66CC33&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=66CC33&border=66CC33" alt="Streak"/>
+
+<br/><br/>
+
+<img height="170" src="https://github-profile-trophy.vercel.app/?username=rogeriodoriko&theme=matrix&no-frame=true&row=7&margin-w=10" alt="Troféus do GitHub"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rogeriodoriko&bg_color=000000&color=66CC33&line=66CC33&point=ffffff&area=true&area_color=66CC33&hide_border=true" alt="Gráfico de atividade"/>
+
+</div>
+
+
 
 <br/><br/>
 
