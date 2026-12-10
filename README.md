@@ -99,6 +99,7 @@ E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu
 <br/>
 
 ## `> stats.sh`
+<div align="center">
 
 <br/><br/>
 
