@@ -24,7 +24,7 @@ rogerio@triunfo-rs:~$ neofetch
   📍 Local .......... Triunfo, RS 🇧🇷
   💼 Trabalho ....... Analista de Suporte @ Mercafacil
   🎓 Faculdade ...... Análise e Desenvolvimento de Sistemas (Uniasselvi)
-  🏫 Base ........... Tecnologia de Sistemas para Internet (IFSUL)
+  🎓 Faculdade ...... Tecnologia de Sistemas para Internet (IFSUL)
   🐧 Foco ........... Linux · Servidores · Redes · IoT
   🤖 Hobby .......... Robôs de sumô e de combate
   🏍️ Garagem ........ Kawasaki Versys 1000
