@@ -102,10 +102,12 @@ E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu
 
 <div align="center">
 
-<a href="https://github.com/rogeriodoriko">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&title_color=66CC33&icon_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&title_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33"/>
-</a>
+<p align="center">
+  <a href="https://github.com/rogeriodoriko">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&hide_border=false&title_color=66CC33&icon_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33&cache_seconds=86400" alt="Estatísticas do GitHub"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&title_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33&cache_seconds=86400" alt="Linguagens mais usadas"/>
+  </a>
+</p>
 
 <br/><br/>
 
