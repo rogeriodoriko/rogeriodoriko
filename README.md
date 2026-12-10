@@ -1,37 +1,123 @@
-# Olá, me chamo Rogerio Fernandes! 
-<h3>Bem vindo ao meu perfil GitHub 👋</h3>
-<a href="https://www.linkedin.com/in/rogerio-fernandes78/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40"/></a> <a href="https://www.instagram.com/rogeriodoriko/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" width="40" height="40"/></a>
-  
-<h2>Quem Sou?</h2>
-<p>👋 Tenho 22 anos, sou de Triunfo-RS e sou apaixonado por tecnologia. Atualmente, estou no terceiro semestre do curso de Tecnologia de Sistemas para Internet no IFSUL Campus Charqueadas.
-Como desenvolvedor front-end junior, estou focado em aprimorar minhas habilidades em HTML, CSS e JavaScript. Adoro transformar conceitos em interfaces atraentes e interativas, buscando sempre a melhor experiência para o usuário. 
-Além disso, estou aberto a aprender novas tecnologias e frameworks para expandir meu conhecimento e me tornar um desenvolvedor mais completo. Estou sempre em busca de desafios e projetos interessantes que possam ajudar a aprimorar minhas habilidades e contribuir para a comunidade de desenvolvimento.
-No meu tempo livre, gosto de explorar novas tendências do mundo do desenvolvimento web, ler artigos técnicos e participar de comunidades online para compartilhar conhecimentos e aprender com outros desenvolvedores talentosos.
-Se você tem algum projeto em mente ou está em busca de um colaborador para uma iniciativa, adoraria contribuir! Sinta-se à vontade para entrar em contato comigo por meio dos links abaixo. Vamos construir coisas incríveis juntos!</p>
-<div> 
-<h2>Principais skills</h2>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original-wordmark.svg" width="40" height="40" padding="25px" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" height="50" padding="25px" />
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=200&section=header&text=Rogério%20Fernandes&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Suporte%20%7C%20Linux%20%7C%20Servidores%20%7C%20Redes%20%7C%20IoT&descAlignY=58&descSize=18" width="100%"/>
 
-<h2>Ferramentas</h2>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" padding="25px"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" padding="25px"/> 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Analista+de+Suporte+na+Mercafacil;Apaixonado+por+Linux+e+Servidores;Redes+%2B+IoT+%2B+Automa%C3%A7%C3%A3o;Ainda+codando+uns+projetos+web+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/rogerio-fernandes78/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/rogeriodoriko/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://github.com/rogeriodoriko" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=rogeriodoriko&label=Visitas&color=7c3aed&style=flat-square" alt="visitas"/>
+
 </div>
-<div> 
-<a href="https://github.com/rogeriodoriko">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&theme=dracula" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+
+---
+
+## 👋 Quem sou eu?
+
+Fala! Eu sou o **Rogério**, tenho **24 anos**, sou de **Triunfo-RS** e apaixonado por tecnologia.
+
+Hoje trabalho como **Analista de Suporte na [Mercafacil](https://www.mercafacil.com/)**, onde resolvo problemas reais, converso com clientes e mergulho na parte técnica do dia a dia. Minha formação é em **Tecnologia de Sistemas para Internet** pelo IFSUL, e foi dali que saiu a base do desenvolvimento web, que ainda levo comigo em projetos paralelos.
+
+Com o tempo meu interesse mudou: saí do foco em front-end e fui para o que acontece **por baixo do capô**. Gosto de entender como as coisas funcionam, da infraestrutura ao hardware.
+
+### 🎯 O que mais me move hoje
+
+- 🐧 **Linux**: terminal, administração e automação
+- 🖥️ **Servidores**: configuração, manutenção e troubleshooting
+- 🌐 **Redes**: como os dados trafegam e onde costumam quebrar
+- 📡 **IoT**: juntar hardware e software para dar vida às ideias
+- 🛠️ **Suporte técnico**: diagnosticar, resolver e documentar
+- 💻 **Projetos web**: sigo desenvolvendo, só que sem a pira de ser front-end
+
+---
+
+## 🧰 Skills
+
+### Infraestrutura & Sistemas
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" title="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="45" height="45" title="Ubuntu"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="45" height="45" title="Bash"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="45" height="45" title="Nginx"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45" title="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" title="Git"/>
+</p>
+
+### IoT & Hardware
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="45" height="45" title="Arduino"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" title="C"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" title="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="45" height="45" title="Raspberry Pi"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" title="Python"/>
+</p>
+
+### Desenvolvimento Web
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" title="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" title="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" title="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="45" height="45" title="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" title="MySQL"/>
+</p>
+
+### Ferramentas
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" title="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="45" height="45" title="Figma"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="45" height="45" title="Photoshop"/>
+</p>
+
+---
+
+## 🌱 Agora
+
+- 🔭 Trabalhando com **suporte técnico** na Mercafacil
+- 📚 Estudando **Linux, servidores e redes** mais a fundo
+- 🔌 Brincando com **projetos de IoT**
+- 💡 Tocando alguns **projetos web** nas horas vagas
+- 🤝 Aberto a colaborar em projetos open source e ideias interessantes
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <a href="https://github.com/rogeriodoriko">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&theme=dracula"/>
+  </a>
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com/?user=rogeriodoriko&theme=dracula&hide_border=true" height="170"/>
 </div>
-<!--
-**rogeriodoriko/rogeriodoriko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Vamos conversar?
+
+Se você tem um projeto, uma dúvida sobre Linux/redes/IoT ou só quer trocar uma ideia, é só chamar:
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/rogerio-fernandes78/" target="_blank">
+  <img src="https://img.shields.io/badge/Falar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=120&section=footer" width="100%"/>
+
+</div>
