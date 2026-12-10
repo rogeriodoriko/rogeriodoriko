@@ -100,22 +100,6 @@ E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu
 
 ## `> stats.sh`
 
-<div align="center">
-
-<img height="170" src="https://streak-stats.demolab.com/?user=rogeriodoriko&background=000000&ring=66CC33&fire=66CC33&currStreakLabel=66CC33&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=66CC33&border=66CC33" alt="Streak"/>
-
-<br/><br/>
-
-<img height="170" src="https://github-profile-trophy.vercel.app/?username=rogeriodoriko&theme=matrix&no-frame=true&row=7&margin-w=10" alt="Troféus do GitHub"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rogeriodoriko&bg_color=000000&color=66CC33&line=66CC33&point=ffffff&area=true&area_color=66CC33&hide_border=true" alt="Gráfico de atividade"/>
-
-</div>
-
-
-
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=rogeriodoriko&background=000000&ring=66CC33&fire=66CC33&currStreakLabel=66CC33&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=66CC33&border=66CC33" height="170"/>
