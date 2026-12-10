@@ -9,7 +9,6 @@
 <a href="https://www.linkedin.com/in/rogerio-fernandes78/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=66CC33"/></a>
 <a href="https://www.instagram.com/rogeriodoriko/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=66CC33"/></a>
 <a href="https://github.com/rogeriodoriko"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=66CC33"/></a>
-<img src="https://komarev.com/ghpvc/?username=rogeriodoriko&label=VISITAS&color=66CC33&labelColor=000000&style=for-the-badge"/>
 
 </div>
 
