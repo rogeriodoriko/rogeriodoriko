@@ -1,124 +1,131 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=200&section=header&text=Rogério%20Fernandes&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Suporte%20%7C%20Linux%20%7C%20Servidores%20%7C%20Redes%20%7C%20IoT&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:0b1f0b,100:66CC33&height=230&section=header&text=ROG%C3%89RIO%20FERNANDES&fontSize=48&fontColor=66CC33&stroke=66CC33&strokeWidth=1&animation=twinkling&fontAlignY=40&desc=%3E_%20suporte%20%7C%20linux%20%7C%20redes%20%7C%20iot%20%7C%20rob%C3%B4s%20%7C%20estrada&descAlignY=62&descSize=16&descColor=ffffff" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Analista+de+Suporte+na+Mercafacil;Apaixonado+por+Linux+e+Servidores;Redes+%2B+IoT+%2B+Automa%C3%A7%C3%A3o;Ainda+codando+uns+projetos+web+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=66CC33&background=00000000&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+Rog%C3%A9rio%2C+24+anos;%24+cat+cargo.txt+%E2%86%92+Analista+de+Suporte+%40+Mercafacil;%24+sudo+apt+install+curiosidade;%24+ping+-c+1+rob%C3%B4s+%E2%86%92+sum%C3%B4+e+combate;%24+ride+--bike+versys1000+--destino+qualquer+lugar" alt="Typing SVG"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/rogerio-fernandes78/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=66CC33"/></a>
+<a href="https://www.instagram.com/rogeriodoriko/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=66CC33"/></a>
+<a href="https://github.com/rogeriodoriko"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=66CC33"/></a>
+<img src="https://komarev.com/ghpvc/?username=rogeriodoriko&label=VISITAS&color=66CC33&labelColor=000000&style=for-the-badge"/>
+
+</div>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/rogerio-fernandes78/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/rogeriodoriko/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://github.com/rogeriodoriko" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+## `> sobre_mim.sh`
+
+```bash
+rogerio@triunfo-rs:~$ neofetch
+
+  👤 Nome ........... Rogério Fernandes
+  🎂 Idade .......... 24 anos
+  📍 Local .......... Triunfo, RS 🇧🇷
+  💼 Trabalho ....... Analista de Suporte @ Mercafacil
+  🎓 Faculdade ...... Análise e Desenvolvimento de Sistemas (Uniasselvi)
+  🏫 Base ........... Tecnologia de Sistemas para Internet (IFSUL)
+  🐧 Foco ........... Linux · Servidores · Redes · IoT
+  🤖 Hobby .......... Robôs de sumô e de combate
+  🏍️ Garagem ........ Kawasaki Versys 1000
+```
+
+Trabalho como **Analista de Suporte na [Mercafacil](https://www.mercafacil.com/)**, onde resolvo problemas reais, converso com clientes e mergulho na parte técnica do dia a dia. Curso **Análise e Desenvolvimento de Sistemas na Uniasselvi**, e minha base em desenvolvimento web veio da época do IFSUL. Ainda levo isso comigo em projetos paralelos, só que sem a pira de ser front-end.
+
+Nas horas vagas, construo **robôs de sumô e de combate**, juntando eletrônica, programação e mecânica na prática (e na pancadaria 🤖⚔️).
+
+E quando o código e os robôs cansam, **pego a estrada**: viajar de moto é meu jeito de desligar a cabeça. 🏍️💨
+
+<br/>
+
+## `> foco.conf`
+
+| | Área | O que eu curto |
+|:-:|:--|:--|
+| 🐧 | **Linux** | Terminal, administração e automação |
+| 🖥️ | **Servidores** | Configuração, manutenção e troubleshooting |
+| 🌐 | **Redes** | Como os dados trafegam e onde costumam quebrar |
+| 📡 | **IoT** | Juntar hardware e software para dar vida às ideias |
+| 🤖 | **Robótica** | Robôs de sumô e de combate |
+| 🛠️ | **Suporte** | Diagnosticar, resolver e documentar |
+| 💻 | **Web** | Projetos paralelos em desenvolvimento |
+
+<br/>
+
+## `> stack.json`
+
+**🐧 Infraestrutura & Sistemas**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx,docker,git&theme=dark"/>
+
+**📡 IoT, Hardware & Robótica**
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,c,cpp,py&theme=dark"/>
+
+**💻 Desenvolvimento Web**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql&theme=dark"/>
+
+**🧰 Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=vscode,github,postman&theme=dark"/> <img src="https://cdn.simpleicons.org/virtualbox/66CC33" width="48" height="48" title="VirtualBox"/>
+
+<br/>
+
+## `> garagem/`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/KAWASAKI-VERSYS%201000-66CC33?style=for-the-badge&logo=kawasaki&logoColor=000000&labelColor=000000"/>
+
+*"Código de dia, asfalto no fim de semana."*
+
+</div>
+
+<br/>
+
+## `> status_atual.log`
+
+```text
+[ OK ] Trabalhando com suporte técnico na Mercafacil
+[ OK ] Cursando ADS na Uniasselvi
+[ .. ] Estudando Linux, servidores e redes a fundo
+[ .. ] Montando projetos de IoT
+[ .. ] Construindo robôs de sumô e combate
+[ .. ] Planejando a próxima viagem de moto
+[ OK ] Aberto a colaborar em projetos open source
+```
+
+<br/>
+
+## `> stats.sh`
+
+<div align="center">
+
+<a href="https://github.com/rogeriodoriko">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&title_color=66CC33&icon_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&title_color=66CC33&text_color=c9d1d9&bg_color=000000&border_color=66CC33"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rogeriodoriko&label=Visitas&color=7c3aed&style=flat-square" alt="visitas"/>
+<img src="https://streak-stats.demolab.com/?user=rogeriodoriko&background=000000&ring=66CC33&fire=66CC33&currStreakLabel=66CC33&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=66CC33&border=66CC33" height="170"/>
 
 </div>
 
----
+<br/>
 
-## 👋 Quem sou eu?
+## `> contato.sh`
 
-Fala! Eu sou o **Rogério**, tenho **24 anos**, sou de **Triunfo-RS** e apaixonado por tecnologia.
-
-Hoje trabalho como **Analista de Suporte na [Mercafacil](https://www.mercafacil.com/)**, onde resolvo problemas reais, converso com clientes e mergulho na parte técnica do dia a dia. Minha formação é em **Tecnologia de Sistemas para Internet** pelo IFSUL, e foi dali que saiu a base do desenvolvimento web, que ainda levo comigo em projetos paralelos.
-
-Nas horas vagas, também construo **robôs de sumô e de combate**, juntando eletrônica, programação e mecânica na prática (e na pancadaria 🤖⚔️).
-
-### 🎯 O que mais me move hoje
-
-- 🐧 **Linux**: terminal, administração e automação
-- 🖥️ **Servidores**: configuração, manutenção e troubleshooting
-- 🌐 **Redes**: como os dados trafegam e onde costumam quebrar
-- 📡 **IoT**: juntar hardware e software para dar vida às ideias
-- 🤖 **Robótica**: robôs de sumô e de combate
-- 🛠️ **Suporte técnico**: diagnosticar, resolver e documentar
-- 💻 **Projetos web**: sigo desenvolvendo, só que sem a pira de ser front-end
-
----
-
-## 🧰 Skills
-
-### Infraestrutura & Sistemas
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="45" height="45" title="Ubuntu"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="45" height="45" title="Bash"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="45" height="45" title="Nginx"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" title="Git"/>
-</p>
-
-### IoT & Hardware
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="45" height="45" title="Arduino"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" height="45" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" width="45" height="45" title="Raspberry Pi"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" title="Python"/>
-</p>
-
-### Desenvolvimento Web
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" title="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="45" height="45" title="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" title="MySQL"/>
-</p>
-
-### Ferramentas
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" title="Postman"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg" width="45" height="45" title="VirtualBox"/>
-</p>
-
----
-
-## 🌱 Agora
-
-- 🔭 Trabalhando com **suporte técnico** na Mercafacil
-- 📚 Estudando **Linux, servidores e redes** mais a fundo
-- 🔌 Brincando com **projetos de IoT**
-- 💡 Tocando alguns **projetos web** nas horas vagas
-- 🤝 Aberto a colaborar em projetos open source e ideias interessantes
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <a href="https://github.com/rogeriodoriko">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rogeriodoriko&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogeriodoriko&layout=compact&langs_count=7&theme=dracula"/>
-  </a>
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=rogeriodoriko&theme=dracula&hide_border=true" height="170"/>
-</div>
-
----
-
-## 📫 Vamos conversar?
-
-Se você tem um projeto, uma dúvida sobre Linux/redes/IoT ou só quer trocar uma ideia, é só chamar:
+Tem um projeto, uma dúvida sobre Linux/redes/IoT, ou quer trocar uma ideia sobre robôs e rolê de moto? É só chamar:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/rogerio-fernandes78/" target="_blank">
-  <img src="https://img.shields.io/badge/Falar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/rogerio-fernandes78/"><img src="https://img.shields.io/badge/CHAMAR%20NO%20LINKEDIN-66CC33?style=for-the-badge&logo=linkedin&logoColor=000000"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:66CC33&height=120&section=footer" width="100%"/>
 
 </div>
