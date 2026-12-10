@@ -30,7 +30,7 @@ Fala! Eu sou o **Rogério**, tenho **24 anos**, sou de **Triunfo-RS** e apaixona
 
 Hoje trabalho como **Analista de Suporte na [Mercafacil](https://www.mercafacil.com/)**, onde resolvo problemas reais, converso com clientes e mergulho na parte técnica do dia a dia. Minha formação é em **Tecnologia de Sistemas para Internet** pelo IFSUL, e foi dali que saiu a base do desenvolvimento web, que ainda levo comigo em projetos paralelos.
 
-Com o tempo meu interesse mudou: saí do foco em front-end e fui para o que acontece **por baixo do capô**. Gosto de entender como as coisas funcionam, da infraestrutura ao hardware.
+Nas horas vagas, também construo **robôs de sumô e de combate**, juntando eletrônica, programação e mecânica na prática (e na pancadaria 🤖⚔️).
 
 ### 🎯 O que mais me move hoje
 
@@ -38,6 +38,7 @@ Com o tempo meu interesse mudou: saí do foco em front-end e fui para o que acon
 - 🖥️ **Servidores**: configuração, manutenção e troubleshooting
 - 🌐 **Redes**: como os dados trafegam e onde costumam quebrar
 - 📡 **IoT**: juntar hardware e software para dar vida às ideias
+- 🤖 **Robótica**: robôs de sumô e de combate
 - 🛠️ **Suporte técnico**: diagnosticar, resolver e documentar
 - 💻 **Projetos web**: sigo desenvolvendo, só que sem a pira de ser front-end
 
@@ -77,8 +78,8 @@ Com o tempo meu interesse mudou: saí do foco em front-end e fui para o que acon
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" title="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="45" height="45" title="Figma"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="45" height="45" title="Photoshop"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" title="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg" width="45" height="45" title="VirtualBox"/>
 </p>
 
 ---
